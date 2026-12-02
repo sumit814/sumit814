@@ -226,17 +226,7 @@
 <p align="center"><img src="assets/sec_telemetry.svg" width="100%" alt="07 // LIVE_TELEMETRY"/></p>
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=sumit814&show_icons=true&hide_border=true&bg_color=000000&title_color=00ff9d&icon_color=00ff9d&text_color=c8ffe6&ring_color=00ff9d"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sumit814&layout=compact&hide_border=true&bg_color=000000&title_color=00ff9d&text_color=c8ffe6"/>
-</p>
-<p align="center">
   <img src="https://streak-stats.demolab.com/?user=sumit814&hide_border=true&background=000000&ring=00ff9d&fire=00ff9d&currStreakLabel=00ff9d&sideLabels=c8ffe6&currStreakNum=ffffff&sideNums=ffffff&dates=6fe9b0"/>
-</p>
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=sumit814&theme=matrix&no-frame=true&no-bg=true&margin-w=10&column=7"/>
-</p>
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=sumit814&bg_color=000000&color=00ff9d&line=00ff9d&point=ffffff&area=true&area_color=00ff9d&hide_border=true"/>
 </p>
 <p align="center">
   <img src="https://raw.githubusercontent.com/sumit814/sumit814/output/github-snake-dark.svg" alt="contribution snake"/>
